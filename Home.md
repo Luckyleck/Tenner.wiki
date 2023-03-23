@@ -6,5 +6,5 @@ Developed by Alex L.
 
 Table of Contents
 
-1.[FeatureList](Feature-List)
+- [FeatureList](Feature-List)
 
