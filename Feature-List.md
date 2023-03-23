@@ -10,7 +10,7 @@ The user profile page will display the user's information.
 <img src="https://gcdnb.pbrd.co/images/fJwhZVlf39Xm.png?o=1" width=auto height=300>
 
 
-## Gig Page && Review (2 days)
+## Gig Page & Review (2 days)
 This will be the main display page for the seller's gig. The user is presented with all the information that they need to know about before purchasing the product.  
 <img src="https://gcdnb.pbrd.co/images/eOfdAz5A3McG.png?o=1" width=auto height=300>  
   
@@ -18,7 +18,7 @@ This will be the main display page for the seller's gig. The user is presented w
 
 
 
-## Gig Listing and Periphery (2 days)
+## Gig Listing & Periphery (2 days)
 This will be multi-faceted
 - Nav Bar
     * <img src="https://gcdnb.pbrd.co/images/iYNTpYFgjXRJ.png?o=1" width=900 height=auto>  
