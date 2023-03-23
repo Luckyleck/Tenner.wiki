@@ -30,8 +30,8 @@ This will be multi-faceted
 ## Search Bar & Categories (1 day)
 The search bar will allow users to search for a specific gig by category and related words.  The categories will be hoverable, displaying a particular type of service in a window appearing below.
 
-## Likes (1 day)
-Allow users to like certain gigs and track them on their profile.
+## Likes & Notifications (1 day)
+Allow users to like certain gigs and track them visibly on their profile. Notifications will be for users to see their replies for sellers. The notifactions window will appear when the bell icon in the Nav is clicked on.
 
 
 
