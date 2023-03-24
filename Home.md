@@ -7,4 +7,5 @@ Developed by Alex L.
 Table of Contents
 
 - [Feature List](Feature-List)
+- [Schema](Schema)
 
