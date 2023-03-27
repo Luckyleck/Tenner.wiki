@@ -1,1 +1,1 @@
-Made by Disney
+©Disney•Pixar. All rights reserved.
