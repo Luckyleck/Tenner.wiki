@@ -18,13 +18,14 @@
                 seller_id: 1,
                 title: "I will teach you how to sing well",
                 description: "I've been in the professional music scene for years and would like to share my knowledge. With me you'll learn to sing like Pavarotti", 
-                base_price: "35$
+                base_price: "35$"
             },
             2: {
                 id: 2,
                 seller_id: 2,
-                title: "I will teach you how to play Apex Legends Well",
-                description: "Sign up for a lesson with me and you'll be able to get that Victory every game! Did you know the characters in the game run at different speeds?!"
+                title: "I will teach you how to play Apex Legends like a god!",
+                description: "Sign up for a lesson with me and you'll be able to get that Victory every game! Did you know the characters in the game run at different speeds?!",
+                base_price: "25$"
             }
         },
         likes: {
