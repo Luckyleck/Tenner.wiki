@@ -11,7 +11,7 @@
 `POST /api/session` - log in
 `DELETE /api/session` - log out
 
-## gigs
+## `gigs`
 
 `GET /api/gigs` - returns a list of all the gigs
 
