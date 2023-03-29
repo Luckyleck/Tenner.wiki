@@ -2,14 +2,14 @@
 
 ## `users`
 
-`GET /api/users` - returns a list of all users
-`POST /api/users` - sign up
+`GET /api/users` : returns a list of all users  
+`POST /api/users` : sign up
 
 ## `session`
 
-`GET /api/session` - restore session
-`POST /api/session` - log in
-`DELETE /api/session` - log out
+`GET /api/session` : restore session  
+`POST /api/session` : log in  
+`DELETE /api/session` : log out
 
 ## `gigs`
 
