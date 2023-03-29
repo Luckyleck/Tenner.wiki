@@ -9,4 +9,6 @@ Table of Contents
 - [Feature List](Feature-List)
 - [Schema](Schema)
 - [Sample State](Sample-State)
+- [Frontend Routes](Front-End-Routes)
+- [Backend Routes](Back-end-routes)
 
