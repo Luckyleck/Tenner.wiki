@@ -13,7 +13,7 @@
 
 ## `gigs`
 
-`GET /api/gigs` - returns a list of all the gigs
+`GET /api/gigs` : returns a list of all the gigs
 
 > Routes are subject to change during the development
 
