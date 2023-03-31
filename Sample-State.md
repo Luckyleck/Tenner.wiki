@@ -15,7 +15,7 @@
         gigs: {
             1: {
                 id: 1,
-                seller_id: 1,
+                sellerId: 1,
                 title: "I will teach you how to sing well",
                 description: "I've been in the professional music scene for years and would like to share my knowledge. With me you'll learn to sing like Pavarotti", 
                 basePrice: "35$"
