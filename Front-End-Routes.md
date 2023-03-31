@@ -13,7 +13,7 @@
 - `<NavBar/>` : The navbar that will include the search component
 - `<GigsIndex/>` : List out all the gigs with `<GigIndexItem/>`
 
-`/gigs/:gigs` : A page of a single gig
+`/gigs/:gigId` : A page of a single gig
 - `<GigShow/>` : The Gigs info (Description, photos)
 - `<SellerProfile/>` : Info about the seller
 
