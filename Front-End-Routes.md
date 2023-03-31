@@ -7,7 +7,7 @@
 
 `/users/:userId` : user profile page  
 - `<Profile/>` : Profile info and photo
-- `<Reviews/>` :
+- `<Reviews/>` : 
 
 `/gigs` : list of gigs  
 - `<NavBar/>` : The navbar that will include the search component
