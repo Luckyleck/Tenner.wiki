@@ -1,6 +1,6 @@
-### Welcome to the Tenner Wiki!
+## Welcome to the Tenner Wiki!
 
-## Tenner is to be a clone of the website Fiverr.
+### Tenner is to be a clone of the website Fiverr.
 
 ## [Live Link](Link)
 Developed by Alex L.
