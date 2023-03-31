@@ -31,14 +31,14 @@ The database will use PostgreSQL
 |`description`|text|not null|
 |`base_price`|integer|not null, indexed|
 |`created_at`|datatime|not null|
-|`updated_a`t|datetime|not null|
+|`updated_at`|datetime|not null|
 
 - `seller_id` references `users`
 - index on `seller_id, unique: true`
 - index on `base_price`
 
 - `has_many: likes`
-- `has_one: seller`
+- `belongs_to: seller`
 
 ## `likes`
 |column name|data type|details|
@@ -46,11 +46,14 @@ The database will use PostgreSQL
 |`id`|bigint|not null, indexed, unique|
 |`gig_id`|bigint|not null, indexed, unique|
 |`liker_id`|bigint|not null, indexed, unique|
+|`created_at`|datatime|not null|
+|`updated_at`|datetime|not null|
 
 - index on `gig_id, unique: true`
 - index on `liker_id, unique: true`
 
 - `belongs to: user`
+
 ## `reviews`
 |column name|data type|details|
 |-|-|-|
@@ -58,7 +61,8 @@ The database will use PostgreSQL
 |`gig_id`|bigint|not null, indexed, unique|
 |`reviewer_id`|bigint|not null, indexed, unique|
 |`body`|text|not null|
-|`response_from_seller`|text| |
+|`created_at`|datatime|not null|
+|`updated_at`|datetime|not null|
 
 - index on `gig_id`, unique: true`
 - index on `reviewer_id, unique: true`
