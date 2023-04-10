@@ -62,7 +62,7 @@ The database will use PostgreSQL
 |`communication_rating`|integer||
 |`recommend_rating`|integer||
 |`service_rating`|integer||
-|`gig_id`|bigint|not null, indexed, unique (temporarily not include)|  
+|`gig_id`|bigint|not null, indexed, unique (temporarily not included)|  
 |`reviewer_id`|bigint|not null, indexed, unique|
 |`body`|text|not null|
 |`created_at`|datatime|not null|
