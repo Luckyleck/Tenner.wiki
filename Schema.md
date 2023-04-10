@@ -29,6 +29,7 @@ The database will use PostgreSQL
 |`seller_id`|bigint|not null, indexed, unique|
 |`title`|string|not null|
 |`description`|text|not null|
+|`likes`|integer|indexed|
 |`base_price`|integer|not null, indexed|
 |`created_at`|datatime|not null|
 |`updated_at`|datetime|not null|
