@@ -58,7 +58,11 @@ The database will use PostgreSQL
 |column name|data type|details|
 |-|-|-|
 |`id`|bigint|not null, indexed, unique|
-|`gig_id`|bigint|not null, indexed, unique|
+|`review_rating`|integer||
+|`communication_rating`|integer||
+|`recommend_rating`|integer||
+|`service_rating`|integer||
+|`gig_id`|bigint|not null, indexed, unique (temporarily not include)|  
 |`reviewer_id`|bigint|not null, indexed, unique|
 |`body`|text|not null|
 |`created_at`|datatime|not null|
