@@ -20,6 +20,7 @@ The database will use PostgreSQL
 - index on `session_token, unique: true`
 
 - `has_many liked_gigs`
+- `has_many gigs` (gigs they sell)
 - `has_many reviewed_gigs`
 
 ## `gigs`
